@@ -1,6 +1,3 @@
-# app/api/routes/query.py  (UPDATED for Week 3)
-# Added 2 new endpoints: test_connection and direct SQL query
-
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 from pydantic import BaseModel
